@@ -1,0 +1,16 @@
+.DS_Store
+*.db
+*.db-wal
+*.db-shm
+*.log
+*.p12
+*.pfx
+*.pem
+*.key
+*.mobileconfig
+private/
+backups/
+exports/
+# Only the reviewed public config is intended for publication.
+*.conf
+!Shadowrocket-v6.conf
